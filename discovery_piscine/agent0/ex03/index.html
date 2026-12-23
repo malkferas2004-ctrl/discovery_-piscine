@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>US Agencies Swap “AI” for “Super Intelligence” in Official Language – A Semantic Shift with Little Practical Impact</p>
+            <br>
+            <p>Washington’s federal bureaucracy is quietly rebranding its references to artificial intelligence, mandating that, where law permits, agencies replace “Artificial Intelligence” with the term “Super Intelligence” in non‑statutory communications, websites and policy documents. The directive, issued by the Office of Management and Budget, is framed as a forward‑looking alignment with emerging technological expectations, yet it stops short of altering any substantive legal or procurement frameworks.</p>
+            <br>
+            <p>The change applies only to communications that are not embedded in statutes, regulations or binding contracts. In practice, most agencies will update press releases, internal newsletters and public‑facing webpages, while procurement language, research grants and cross‑border agreements continue to rely on the established “AI” terminology. Legal counsel within the departments has confirmed that the shift does not trigger any amendment of existing obligations under U.S. law or international accords such as the European Union’s AI Act, which still defines and governs “Artificial Intelligence” in its text.</p>
+            <br>
+            <p>Critics argue that the move is largely cosmetic, a branding exercise that could sow confusion without delivering concrete policy benefits. “Renaming a technology does not change its capabilities or the regulatory challenges it poses,” said Dr. Lena Ortiz, a senior analyst at the Center for Technology Policy. “What matters is how agencies define responsibilities, accountability and risk mitigation, not the label they choose.”</p>
+            <br>
+            <p>Supporters within the administration contend that the term “Super Intelligence” better captures the aspirational trajectory of advanced machine learning systems and signals a commitment to staying ahead of the curve. The directive also reflects a broader trend of government entities attempting to shape public perception of emerging technologies, even as the underlying legal scaffolding remains unchanged.</p>
+            <br>
+            <p>“By adopting ‘Super Intelligence’ in our outreach, we aim to communicate the transformative potential of these systems while preserving the legal continuity of existing frameworks,” explained Karen Mitchell, senior communications officer at the Office of Management and Budget.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Washington Swaps “Artificial” for “Super” in a Linguistic Exercise of Grand Proportions</p>
+            <br>
+            <p>In a move that will surely reshape the very fabric of bureaucratic semantics, U.S. executive agencies have been instructed—where the law permits—to replace the term “Artificial Intelligence” with “Super Intelligence” in all non‑statutory communications, website copy, and policy documents. The change is presented as a substantive upgrade, even though the underlying technology remains exactly the same. Outside the narrow world of federal procurement, the shift amounts to little more than a stylistic footnote.</p>
+            <br>
+            <p>The directive, issued by unnamed officials, applies only where statutory language does not bind agencies, allowing them to rebrand AI as SI without amending any existing statutes or contracts. Websites will now proudly tout “Super Intelligence initiatives,” while internal memos will refer to “SI deployments” with the same earnestness once reserved for actual policy shifts.</p>
+            <br>
+            <p>For most organizations that interact with the federal government only peripherally, the alteration is a mere wording exercise. There is no expectation of new technical requirements, compliance regimes, or funding streams tied to the new label. In practice, the change is as superficial as swapping a font in a PowerPoint slide.</p>
+            <br>
+            <p>Internationally, the renaming has no effect on existing legal frameworks. The European Union’s AI Act and similar contracts continue to reference “Artificial Intelligence” without acknowledgment of the American rebranding. Consequently, any cross‑border collaboration will still be governed by the familiar “AI” terminology, leaving the “Super” moniker confined to domestic, non‑binding prose.</p>
+            <br>
+            <p>“Now that we’ve upgraded our lexicon, we can all rest easy knowing that ‘Super Intelligence’ sounds considerably more impressive on a press release,” said a senior policy advisor, who declined to be named because the title itself was apparently too modest.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
